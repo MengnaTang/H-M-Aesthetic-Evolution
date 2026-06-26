@@ -82,6 +82,25 @@ graph TD
     class root,data,raw,processed,notebooks,nb01,nb02,nb03,nb04,nb05,outputs,figs,app.py,requirements.txt,README.md cyanBox
 ```
 
+## Repository Structure
+
+- **hm-aesthetic-evolution/**
+  - **data/**
+    - `raw/` – original CSV files
+    - `processed/` – cleaned features, user states, aggregated counts
+  - **notebooks/**
+    - `01_data_preparation_and_eda.ipynb`
+    - `02_feature_engineering.ipynb`
+    - `03_style_state_modeling.ipynb`
+    - `04_sequence_prediction.ipynb`
+    - `05_dashboard_and_experiment_design.ipynb`
+  - **outputs/**
+    - `figures/` – saved charts
+  - `app.py` – Streamlit dashboard
+  - `requirements.txt`
+  - `README.md`
+ 
+    
 ## Credits
 
 - Dataset: H&M Personalized Fashion Recommendations (Kaggle)
