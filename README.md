@@ -53,20 +53,22 @@ Python, Pandas, NumPy, Scikit‑learn, SciPy, Matplotlib, Seaborn, Streamlit, Py
    ```bash
    streamlit run app.py
    ```
-
+   
 ## Repository Structure
 
 ```mermaid
-flowchart TD
-    root[hm-aesthetic-evolution] --> data
-    root --> notebooks
-    root --> outputs
+graph TD
+    root(hm-aesthetic-evolution)
+
+    root --> data[data/]
+    root --> notebooks[notebooks/]
+    root --> outputs[outputs/]
     root --> app.py
     root --> requirements.txt
     root --> README.md
 
-    data --> raw[data/raw<br/>original CSVs]
-    data --> processed[data/processed<br/>features, states, counts]
+    data --> raw[raw/<br/>original CSVs]
+    data --> processed[processed/<br/>features, states, counts]
 
     notebooks --> nb01[01_data_preparation_and_eda.ipynb]
     notebooks --> nb02[02_feature_engineering.ipynb]
@@ -74,7 +76,7 @@ flowchart TD
     notebooks --> nb04[04_sequence_prediction.ipynb]
     notebooks --> nb05[05_dashboard_and_experiment_design.ipynb]
 
-    outputs --> figs[outputs/figures<br/>saved charts]
+    outputs --> figs[figures/<br/>saved charts]
 
     classDef cyanBox fill:#E0F2F1,stroke:#00838F,stroke-width:2px,rx:10
     class root,data,raw,processed,notebooks,nb01,nb02,nb03,nb04,nb05,outputs,figs,app.py,requirements.txt,README.md cyanBox
