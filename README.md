@@ -57,8 +57,8 @@ Python, Pandas, NumPy, Scikit‑learn, SciPy, Matplotlib, Seaborn, Streamlit, Py
 ## Repository Structure
 
 ```mermaid
-graph TD
-    root(hm-aesthetic-evolution) --> data
+flowchart TD
+    root[hm-aesthetic-evolution] --> data
     root --> notebooks
     root --> outputs
     root --> app.py
@@ -75,6 +75,9 @@ graph TD
     notebooks --> nb05[05_dashboard_and_experiment_design.ipynb]
 
     outputs --> figs[outputs/figures<br/>saved charts]
+
+    classDef cyanBox fill:#E0F2F1,stroke:#00838F,stroke-width:2px,rx:10
+    class root,data,raw,processed,notebooks,nb01,nb02,nb03,nb04,nb05,outputs,figs,app.py,requirements.txt,README.md cyanBox
 ```
 
 ## Credits
